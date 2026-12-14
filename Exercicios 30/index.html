@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Livraria</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <!--Cabeçalho do meu site-->
+    <header class="cabecalho">
+
+        <!--Aqui estou colocando o menu de navegação-->
+        <nav>
+            <a href="index.html">
+                <img src="./images/logo.jpeg" alt="Logo da Livraria" class="logo">
+            </a>
+            <ul class="menu">
+                <li><a href="index.html">Inicio</a></li>
+                <li><a href="./pages/sobre.html">Sobre</a></li>
+                <li><a href="./pages/contato.html">Contato</a></li>
+            </ul>
+        </nav>
+    </header>
+    <main>
+        <!-- Aqui estou colocando o Banner principal -->
+        <section id="banner">
+            <h1>Livraria da ISA</h1>
+            <p>É um espaço aconchegante e especial, cheio de histórias, descobertas e livros para todos os
+                gostos. Quero que
+                cada pessoa que entre aqui se sinta acolhida e encontre uma leitura que marque sua vida.</p>
+            <!--Aqui estou acresentando um botão para interação com o JavaScript-->
+            <button id="botao mensagem" onclick="mostrarMensagem()" Conheça nossa livraria>Saiba mais</button>
+        </section>
+
+        <!--Apresentação-->
+        <section class="secao">
+            <h2>Bem vindo à Página</h2>
+            <p>Sou uma livraria que reúne diversos livros e histórias, com uma grande variedade de referências para
+                todos os gostos. Aqui, você pode encontrar obras de diferentes gêneros, autores e temas, tornando
+                cada visita uma nova oportunidade de descobrir algo especial. </p>
+            <p>Queremos tornar a leitura cada vez mais acessível, para que todos tenham a oportunidade de encontrar
+                um livro que desperte sua imaginação e faça parte da sua história.</p>
+        </section>
+
+        <!--Aqui estou colocndo mais uma section para as Categorias-->
+
+        <section class="secao">
+            <h2>Encontre seu gênero preferido</h2>
+            <div class="cards">
+                <div class="card">
+                    <h3>Romances</h3>
+                    <p>Livros de romance contam histórias de amor, encontros e sentimentos, envolvendo o leitor
+                        em momentos emocionantes e inesquecíveis.</p>
+                </div>
+                <div class="card">
+                    <h3>Ficção</h3>
+                    <p>Livros de ficção apresentam histórias imaginárias, cheias de criatividade, aventuras e
+                        mundos que despertam a imaginação.</p>
+                </div>
+                <div class="card">
+                    <h3>Infantis</h3>
+                    <p>Livros infantis trazem histórias divertidas e educativas, estimulando a imaginação e o
+                        aprendizado das crianças. </p>
+                </div>
+                <div class="card">
+                    <h3>Terror</h3>
+                    <p>Livros de terror trazem histórias assustadoras e misteriosas, capazes de despertar medo,
+                        suspense e muita imaginação. </p>
+                </div>
+            </div>
+        </section>
+
+        <!--Aqui vou usar novamente a section para localizar produtos-->
+
+        <section class="secao">
+            <h2>O que você pode encontrar na nossa livraria</h2>
+            <ul class="lista">
+                <li>Livros novos e semi novos</li>
+                <li>Romances</li>
+                <li>Fantasias</li>
+                <li>Infantis</li>
+                <li>Terror</li>
+            </ul>
+        </section>
+
+        <section class="secao contato">
+            <h2>Qual livro você está procurando?</h2>
+            <p>Entre em contato conosco</p>
+            <button type="button">
+                <a href="contato.html" class="botao-link" Fale consco>
+                    Entrar em contato
+            </a>
+        </button>
+            
+        </section>
+    </main>
+
+    <!--Rodapé-->
+    <footer>
+                <p>&copy;2026 Livraria Isa</p>
+                <p>Siga a nossa página: 
+                    <a href="https://www.instagram.com/" target="blank">Instagram</a>
+                </p>
+        </footer>
+
+    <!--JavaScript-->
+    <script>
+        function mostrarMensagem() {
+            document.getElementById("mensagem").textContent =
+                "Que bom ter você por aqui"
+        }
+
+
+    </script>
+</body>
+
+</html>
